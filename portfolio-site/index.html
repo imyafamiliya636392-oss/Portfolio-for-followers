@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alex — Portfolio</title>
+  <meta name="description" content="Alex — Developer & Designer. Portfolio website.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <div class="site-wrap">
+
+    <header class="site-header container">
+      <a class="brand" href="#hero">Alex</a>
+      <nav class="nav">
+        <a href="#works">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section id="hero" class="hero container">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <p class="eyebrow">Welcome — I am</p>
+            <h1>Alex</h1>
+            <p class="lead">Developer & Designer. Creating modern, fast and clean digital experiences.</p>
+
+            <div class="hero-cta">
+              <a href="#works" class="btn primary">View Projects</a>
+              <a href="#contact" class="btn ghost">Get in Touch</a>
+            </div>
+
+            <ul class="skills">
+              <li>HTML / CSS / JS</li>
+              <li>UI/UX Design</li>
+              <li>Responsive Web</li>
+            </ul>
+          </div>
+
+          <div class="hero-right">
+            <div class="profile-card">
+              <img src="assets/avatar.jpg" alt="Alex">
+              <div class="profile-meta">
+                <h3>Alex</h3>
+                <p>Developer & Designer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="works" class="section container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Some sample projects created for demo purpose.</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <a href="#" class="project-link">
+              <img src="assets/project1.jpg" alt="Project 1">
+              <div class="project-info">
+                <h3>Sample Project 1</h3>
+                <p>Landing Page Design</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <a href="#" class="project-link">
+              <img src="assets/project2.jpg" alt="Project 2">
+              <div class="project-info">
+                <h3>Sample Project 2</h3>
+                <p>Dashboard UI/UX</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <a href="#" class="project-link">
+              <img src="assets/project3.jpg" alt="Project 3">
+              <div class="project-info">
+                <h3>Sample Project 3</h3>
+                <p>Responsive Web Design</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section alt container">
+        <div class="about-grid">
+          <div>
+            <h2>About Me</h2>
+            <p>I create modern websites, intuitive user interfaces and minimalistic designs. I combine technology with creativity to produce clean and effective results.</p>
+            <ul class="about-list">
+              <li>20+ sample projects</li>
+              <li>UI/UX & Frontend</li>
+              <li>Fast and clean code</li>
+            </ul>
+          </div>
+
+          <div class="contact-card small">
+            <h3>Quick Info</h3>
+            <p>Email: <a href="#">alex@example.com</a></p>
+            <p>Phone: <a href="#">+000 00 000 00 00</a></p>
+            <a href="#contact" class="btn primary block">Send Message</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Write a message — demo form.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <textarea name="message" rows="6" placeholder="Message..." required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <p id="formMsg" class="form-msg"></p>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer class="site-footer container">
+      <p>© <span id="year"></span> Designed and coded by ShaxzodDev. All rights reserved</p>
+      <nav class="footer-nav">
+        <a href="#works">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
